@@ -1,7 +1,23 @@
+# Virtual environments
 lang/
 venv/
+env/
+myenv/
+
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+
+# Environment variables and secrets
 .env
-.DS_Store
+.env.*
+
+# Jupyter
 .ipynb_checkpoints/
+
+# Mac
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
